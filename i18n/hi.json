@@ -2,6 +2,7 @@
 	"@metadata": {
 		"authors": [
 			"Abijeet Patro",
+			"Bunnypranav",
 			"Saurmandal"
 		]
 	},
@@ -78,6 +79,8 @@
 	"time-night": "निशाचर सम्पादक",
 	"time-early": "सवेरे के सम्पादक",
 	"time-evening": "सांझ के सम्पादक",
+	"thanks-for-caring": "आपकी चिंता के लिए धन्यवाद!",
+	"we-appreciate-you": "हम आपकी प्रशंसा करते हैं!",
 	"thank-fan": "आपके सबसे बड़े प्रशंसक थे",
 	"thanked-most": "वह सदस्य थे जिसे आपने सबसे ज़्यादा धन्यवाद दिए",
 	"share-text": "मैंने $1 में विकिपीडिया पर इस तरह योगदान किया है!\nसम्पादन: $2, चर्चाएँ: $3, धन्यवाद पाए: $4, धन्यवाद दिए: $5 #wikipediaYIR",
