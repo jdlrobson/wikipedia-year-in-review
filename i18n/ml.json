@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"Shem.iz"
+			"Shem.iz",
+			"Vis M"
 		]
 	},
 	"share-to-clipboard": "ചിത്രം ക്ലിപ്പ്ബോർഡിലേക്ക് പങ്കിടുക",
@@ -23,7 +24,7 @@
 	"language-az": "അസർബൈജാനി",
 	"language-pa": "പഞ്ചാബി",
 	"language-fi": "ഫിന്നിഷ്",
-	"language-tr": "ടർക്കിഷ്",
+	"language-tr": "തുർക്കിഷ്",
 	"language-bn": "ബംഗ്ലാ",
 	"language-skr-arab": "സരൈക്കി (അറബിക് ലിപി)",
 	"language-sr-ec": "സെർബിയൻ (സിറിലിക് ലിപി)",
