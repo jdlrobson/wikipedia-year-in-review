@@ -60,7 +60,9 @@
  * @property {number} talkEdits
  * @property {number} pageEdits non-zero on wikisource
  * @property {number} articleEdits
+ * @property {number} articlesCreated
  * @property {number} fileUploads
+ * @property {string[]} articleCreations
  * @property {YIRPage[]} top5
  * @property {YIRDay[]} dayofweek
  * @property {YIRTimeSlot[]} hourofweek
@@ -86,6 +88,9 @@
  * @property {string} title
  * @property {string} user
  * @property {number} ns
+ * @property {boolean} new
+ * @property {boolean} minor
+ * @property {boolean} top
  * @property {number} [sizediff]
  * @property {string} timestamp
  */

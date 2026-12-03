@@ -372,6 +372,8 @@ const calculateEditedDates = ( contribs, year ) => {
  * @return {Promise<YIRStatsContribs>}
  */
 const summarize = ( contribs, project, year ) => {
+    const creations = contribs.filter( ( c ) => c && c.new )
+        .filter((/** @type {ApiListObj} */ c) => c && c.ns === 0 );
     const articles = contribs.filter( ( c ) => c && c.ns === 0 );
     const fileUploads = contribs.filter( ( c ) => c && c.ns === 6 ).length;
     const streak = calculateStreak( contribs );
@@ -393,7 +395,10 @@ const summarize = ( contribs, project, year ) => {
         return a + s;
     }, 0 );
     const top5 = top.slice( 0, 5 );
-    return addThumbs(top5.map((t) => t.title), project).then((thumbs) => {
+    const articleCreations = creations.map((c) => c.title)
+        .sort(() => Math.random() < 0.5 ? -1 : 1)
+        .slice( 0, 5 );
+    return addThumbs(top5.map((t) => t.title).concat( articleCreations ), project).then((thumbs) => {
         const dayofweek = topDays( contribDayofweek );
         const hourofweek = topHours( contribDayofweek );
         return {
@@ -407,6 +412,8 @@ const summarize = ( contribs, project, year ) => {
             articlesNumber: top.length,
             totalEdits: contribs.length,
             fileUploads,
+            articleCreations,
+            articlesCreated: creations.length,
             articleEdits: articles.length,
             pageEdits: contribs.filter(
                 (/** @type {ApiListObj} */ c) => c && c.ns === 104
@@ -470,7 +477,7 @@ const resumeContributionsFetch = ( username, year, project, result, maxQueries =
         formatversion: '2',
         list: 'usercontribs',
         ucuser: username,
-        ucprop: 'title|timestamp|sizediff'
+        ucprop: 'title|timestamp|sizediff|flags'
     }, 'usercontribs', result, maxQueries );
 }
 
