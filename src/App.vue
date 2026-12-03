@@ -7,7 +7,9 @@
 		<p class="intro">{{ $i18n( 'intro', language ) }}</p>
 		<label>{{ $i18n( 'project-label', language ) }}</label>
 		<cdx-text-input required
-			pattern="[^\.]*\.(wikivoyage|wikinews|wikiversity|wikibooks|wikiquote|wiktionary|wikifunctions|wikisource|wikipedia|mediawiki|wikidata|wikimedia)\.org" type="text" v-model="project"></cdx-text-input>
+			pattern="[^\.]*\.(wikivoyage|wikinews|wikiversity|wikibooks|wikiquote|wiktionary|wikifunctions|wikisource|wikipedia|mediawiki|wikidata|wikimedia)\.org" type="text"
+			@blur="fixProjectIfNeeded"
+			v-model="project"></cdx-text-input>
 		<cdx-text-input required
 			:placeholder="$i18n( 'username-placeholder', language )"
 			pattern="^[^:]+$"
@@ -103,21 +105,23 @@ const LAST_FIVE = [ YEAR - 1, YEAR - 2, YEAR - 3, YEAR - 4, YEAR - 5 ].map( ( ye
 	label: String( year ),
 	value: String( year )
 } ) );
-const SUPPORTED_PROJECTS = [
-	'wikipedia',
+const SUPPORTED_WWW_PROJECTS = [
+	'mediawiki',
+	'wikidata',
+	'wikifunctions'
+];
+const SUPPORTED_PROJECTS = SUPPORTED_WWW_PROJECTS.concat( [
 	'commons',
+	'wikimedia',
+	'wikipedia',
 	'wikisource',
 	'wiktionary',
-	'wikifunctions',
-	'wikidata',
 	'wikivoyage',
 	'wikinews',
 	'wikiversity',
 	'wikibooks',
 	'wikiquote',
-	'mediawiki',
-	'wikimedia'
-];
+] );
 export default defineComponent( {
 	name: 'App',
 	components: {
@@ -190,6 +194,35 @@ export default defineComponent( {
 		}
 	},
 	methods: {
+		fixProjectIfNeeded() {
+			if ( !this.project.match( new RegExp( `^(${SUPPORTED_PROJECTS.join('|')})$` ) ) ) {
+				return;
+			}
+			const getPrefix = ( project ) => {
+				if ( SUPPORTED_WWW_PROJECTS.includes( project ) ) {
+					return 'www';
+				}
+				if ( project === 'wikimedia' ) {
+					return 'meta';
+				}
+				return 'en';
+			};
+			const parts = this.project.split( '.' );
+			if ( parts.length === 1 ) {
+				if ( this.project === 'meta' || this.project === 'commons' ) {
+					this.project = `${this.project}.wikimedia.org`;
+				} else {
+					this.project = `${getPrefix( parts[0] )}.${this.project}.org`;
+				}
+			}
+			if ( parts.length === 2 ) {
+				if ( parts[1] !== 'org' ) {
+					this.project = `${this.project}.org`;
+				} else {
+					this.project = `${getPrefix( parts[0] )}.${this.project}`;
+				}
+			}
+		},
 		setLanguage( ev ) {
 			const language = ev.target.value;
 			window.location.search = `?uselang=${language}`;
