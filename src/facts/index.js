@@ -1,6 +1,7 @@
 import main from './main';
 import anniversary from './anniversary';
 import articlesCreated from './articlesCreated';
+import articleCreations from './articleCreations';
 import habits from './habits';
 import paragraphs from './paragraphs';
 import topArticles from './topArticles';
@@ -24,6 +25,7 @@ function facts( stats ) {
     pages = pages.concat( streak( stats ) );
     pages = pages.concat( paragraphs( stats ) );
     pages = pages.concat( habits( stats ) );
+    pages = pages.concat( articleCreations( stats, project ) );
     pages = pages.concat( topArticles( stats, project ) );
     pages = pages.concat( talk( stats ) );
     pages = pages.concat( templates( stats ) );
