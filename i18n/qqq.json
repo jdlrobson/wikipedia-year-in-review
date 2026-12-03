@@ -147,5 +147,6 @@
 	"editor-label-custodian": "Label given to editors with 5 or more years of editing. Appended to {{msg-wikimedia|Wp-year-in-review-edit-anniversary-message}}",
 	"editor-label-stalwart": "Label given to editors with 10 or more years of editing. Appended to {{msg-wikimedia|Wp-year-in-review-edit-anniversary-message}}",
 	"editor-label-veteran": "Label given to editors with 15 or more years of editing. Appended to {{msg-wikimedia|Wp-year-in-review-edit-anniversary-message}}",
-	"editor-label-pioneer": "Label given to editors with 20 or more years of editing. Appended to {{msg-wikimedia|Wp-year-in-review-edit-anniversary-message}}"
+	"editor-label-pioneer": "Label given to editors with 20 or more years of editing. Appended to {{msg-wikimedia|Wp-year-in-review-edit-anniversary-message}}",
+	"articles-created-message": "Message celebrating new articles created. Parameters: $1 number of articles created."
 }

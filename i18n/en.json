@@ -145,6 +145,7 @@
     "editor-label-custodian": "You're a custodian!",
     "editor-label-stalwart": "You're a stalwart!",
     "editor-label-veteran": "You're a veteran!",
-    "editor-label-pioneer": "You're a pioneer!"
+    "editor-label-pioneer": "You're a pioneer!",
+    "articles-created-message": "You created <strong>$1</strong><span>articles.</span> Wow!"
 }
 
