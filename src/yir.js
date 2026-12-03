@@ -349,7 +349,6 @@ const calculateStreak = ( contribs ) => {
         }
     }
 
-    console.log('streak debug', longestStreakStartDate);
     return { currentStreak, longestStreak, longestStreakStartDate };
 };
 
@@ -479,6 +478,29 @@ const contributionsFetch = ( username, year, project ) => {
 
 /**
  * @param {string} username
+ * @param {string} project
+ * @return {Promise<YIRStatsUser>}
+ */
+const userInfoFetch = ( username, project ) => {
+    return cacheFetch(`https://${ project }/w/api.php?origin=*&formatversion=2&action=query&format=json&prop=&list=users&meta=&formatversion=2&usprop=registration%7Cgroups&ususers=${encodeURIComponent(username)}`)
+        .then((r) => {
+            if ( r.query && r.query.users && r.query.users.length ) {
+                const user = r.query.users[0];
+                return {
+                    userregistration: user.registration || null,
+                    usergroups: user.groups || []
+                };
+            } else {
+                return {
+                    userregistration: null,
+                    usergroups: []
+                };
+            }
+        });
+};
+
+/**
+ * @param {string} username
  * @param {number} year
  * @param {string} project
  * @return {Promise<YIRStats>}
@@ -494,7 +516,8 @@ const yirRemoteFetch = ( username, year, project ) => {
     return Promise.all( [
         thanksSummary( username, year, project ),
         thankedSummary( username, year, project ),
-        contributionsFetch( username, year, project )
+        contributionsFetch( username, year, project ),
+        userInfoFetch( username, project )
     ] ).then( ( results ) => {
         const summary = Object.assign.apply( {}, results );
         summary.streak = results[2].streak; // Include streak data from contributions

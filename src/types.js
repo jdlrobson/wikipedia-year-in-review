@@ -71,8 +71,14 @@
  * @typedef {Object} YIRStatsMeta
  * @property {number} year
  * @property {string} project
+ */
 /**
- * @typedef {YIRStatsContribs & YIRStatsThanked & YIRStatsThanks & YIRStatsMeta} YIRStats
+ * @typedef {Object} YIRStatsUser
+ * @property {string[]} usergroups
+ * @property {string|null} userregistration
+ */
+/**
+ * @typedef {YIRStatsContribs & YIRStatsThanked & YIRStatsThanks & YIRStatsMeta & YIRStatsUser} YIRStats
  */
 /**
  * @typedef {Object} ApiListObj
@@ -83,9 +89,17 @@
  * @property {string} timestamp
  */
 /**
+ * @typedef {Object} ApiUserListObj
+ * @property {string} name
+ * @property {number} userid
+ * @property {string} registration
+ * @property {string[]} groups
+ */
+/**
  * @typedef {Object} ApiQueryObject
  * @property {ApiListObj[]} [logevents]
  * @property {ApiListObj[]} [usercontribs]
+ * @property {ApiUserListObj[]} [users]
  */
 /**
  * @typedef {Record<string, string>} ApiContinueObject
