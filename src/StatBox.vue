@@ -6,28 +6,32 @@
 </div>
 </template>
 <script>
+import { defineComponent } from 'vue';
 import { CdxIcon } from '@wikimedia/codex';
 import message from './message';
-export default {
+export default defineComponent( {
     name: 'StatBox',
     components: {
         CdxIcon
     },
     computed: {
         valueFormatted() {
+            if ( Array.isArray( this.value ) ) {
+                return this.value.map( ( /** @type {number} */ v ) => message.convertNumber( v ) ).join( ' / ' );
+            }
             return message.convertNumber( this.value );
         }
     },
     props: {
-        icon: String|Object,
+        icon: [ String, Object ],
         value: {
-            type: Number
+            type: [ Number, Array ],
         },
         label: {
             type: String
         }
     }
-};
+} );
 </script>
 <style>
 .statbox {

@@ -64,6 +64,7 @@
 	"files-you-uploaded": "Message describing number of file uploads to project. Please retain HTML markup. Parameter $1 is formatted number of edits.",
 	"files": "word for file uploads\n\nIt goes after the number of uploads on the final summary page of Year in Review.",
 	"edits": "word for edits\n\nIt goes after the number of edits on the final summary page of Year in Review.",
+	"articles-created": "word for articles created\n\nIt goes after the number of articles created on the final summary page of Year in Review.",
 	"no-contributions-this-year": "Message shown if editor has 0 edits. Parameter $1: number representing next year",
 	"no-contributions": "Shown when no contributions found. Appears before the number of the next year.",
 	"next-year": "appears after {{msg-wikimedia|Wp-year-in-review-no-contributions}} and the next year.",

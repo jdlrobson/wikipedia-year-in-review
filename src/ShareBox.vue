@@ -25,14 +25,15 @@
 			:value="stats.totalEdits"
 			:label="$i18n( 'edits' )"
 			:icon="editIcon"></stat-box>
+		<stat-box
+			:value="stats.articlesCreated"
+			:label="$i18n( 'articles-created' )"
+			:icon="editIcon"></stat-box>
 		<stat-box :value="stats.talkEdits"
 			:label="$i18n( 'talk-page-edits' )"
 			:icon="talkIcon"></stat-box>
-		<stat-box :value="stats.thanksCount"
+		<stat-box :value="[stats.thanksCount, stats.thankedCount]"
 			:label="$i18n( 'thanks' )"
-			:icon="thankIcon"></stat-box>
-		<stat-box :value="stats.thankedCount"
-			:label="$i18n( 'thanked' )"
 			:icon="thankIcon"></stat-box>
 		<stat-box v-if="stats.streak.longestStreak > 0"
 			:value="stats.streak.longestStreak"
