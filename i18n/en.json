@@ -138,6 +138,13 @@
     "gadget-message": "You edited gadgets and interface messages <strong>$1</strong> <span>times</span>",
     "appreciated-message": "You were appreciated by <strong>$1</strong> <span>editors</span>",
     "appreciated-message-1a": "And you showed appreciation to <strong>$1</strong> <span>other humans</span>",
-    "appreciated-message-1b": "You showed appreciation to <strong>$1</strong> <span>other humans</span>"
+    "appreciated-message-1b": "You showed appreciation to <strong>$1</strong> <span>other humans</span>",
+    "edit-anniversary-message": "This is the <strong>$1</strong><span>year</span> you have edited $2. Thanks for being here. $3",
+    "editor-label-builder": "You're a builder!",
+    "editor-label-guardian": "You're a guardian!",
+    "editor-label-custodian": "You're a custodian!",
+    "editor-label-stalwart": "You're a stalwart!",
+    "editor-label-veteran": "You're a veteran!",
+    "editor-label-pioneer": "You're a pioneer!"
 }
 

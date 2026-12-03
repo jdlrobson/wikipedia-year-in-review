@@ -1,4 +1,5 @@
 import main from './main';
+import anniversary from './anniversary';
 import habits from './habits';
 import paragraphs from './paragraphs';
 import topArticles from './topArticles';
@@ -15,7 +16,8 @@ import streak from './streak';
 function facts( stats ) {
     const year = stats.year;
     const project = stats.project;
-    let pages = [];
+    let /** @type {YIRFact[]} */ pages = [];
+    pages = pages.concat( anniversary( stats ) );
     pages.push( main( stats, year, project ) )
     pages = pages.concat( streak( stats ) );
     pages = pages.concat( paragraphs( stats ) );

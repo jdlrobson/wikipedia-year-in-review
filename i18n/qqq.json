@@ -140,5 +140,12 @@
 	"gadget-message": "Message celebrating gadget edits. Parameters: $1 total MediaWiki namespace edits.",
 	"appreciated-message": "Message celebrating being thanked. Parameters: $1 total number of different humans that thanked you.",
 	"appreciated-message-1a": "Identical to {{msg-wikimedia|Wp-year-in-review-appreciated-message-1b}} but can append 'and' to join it with {{msg-wikimedia|Wp-year-in-review-appreciated-message}}",
-	"appreciated-message-1b": "Message celebrating thanks. Parameters: $1 total number of different humans that you thanked."
+	"appreciated-message-1b": "Message celebrating thanks. Parameters: $1 total number of different humans that you thanked.",
+	"edit-anniversary-message": "Message celebrating how long the user has been editing. Shown on the first slide. Parameters: $1 ordinal number of years (e.g. '7th'); $2 project name (e.g. {{msg-wikimedia|Wp-year-in-review-project-wikipedia}}); $3 editor label (e.g. {{msg-wikimedia|Wp-year-in-review-editor-label-builder}})",
+	"editor-label-builder": "Label given to editors in their first year. Appended to {{msg-wikimedia|Wp-year-in-review-edit-anniversary-message}}",
+	"editor-label-guardian": "Label given to editors with 2 or more years of editing. Appended to {{msg-wikimedia|Wp-year-in-review-edit-anniversary-message}}",
+	"editor-label-custodian": "Label given to editors with 5 or more years of editing. Appended to {{msg-wikimedia|Wp-year-in-review-edit-anniversary-message}}",
+	"editor-label-stalwart": "Label given to editors with 10 or more years of editing. Appended to {{msg-wikimedia|Wp-year-in-review-edit-anniversary-message}}",
+	"editor-label-veteran": "Label given to editors with 15 or more years of editing. Appended to {{msg-wikimedia|Wp-year-in-review-edit-anniversary-message}}",
+	"editor-label-pioneer": "Label given to editors with 20 or more years of editing. Appended to {{msg-wikimedia|Wp-year-in-review-edit-anniversary-message}}"
 }
