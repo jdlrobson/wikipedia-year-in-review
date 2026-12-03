@@ -66,6 +66,7 @@
  * @property {YIRTimeSlot[]} hourofweek
  * @property {YIRImage[]} thumbs
  * @property {YIRStreak} streak
+ * @property {string[]} [editedDates] ISO (YYYY-MM-DD) dates within the year the user edited on
  */
 /**
  * @typedef {Object} YIRStatsMeta

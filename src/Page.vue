@@ -77,6 +77,8 @@ p {
 img {
     width: auto;
 	max-height: 20vh;
+    max-width: 100%;
+    height: auto;
     background-size: cover;
     margin-bottom: 10px;
 }

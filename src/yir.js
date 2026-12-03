@@ -1,7 +1,7 @@
 // https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Using_IndexedDB
 const DELAY = 300;
 
-const CACHE_VERSION = 3;
+const CACHE_VERSION = 5;
 const CACHE_KEY = `cache-summaries-${CACHE_VERSION}`;
 let shortTermCache, summaryCache;
 // localStorage may not be available if running in Node.js
@@ -354,13 +354,28 @@ const calculateStreak = ( contribs ) => {
 
 /**
  * @param {ApiListObj[]} contribs
+ * @param {number} year
+ * @return {string[]} ISO ( YYYY-MM-DD ) dates within the given year on which the user made at least one edit
+ */
+const calculateEditedDates = ( contribs, year ) => {
+    return Array.from( new Set(
+        contribs
+            .filter( ( c ) => c && new Date( c.timestamp ).getUTCFullYear() === year )
+            .map( ( c ) => new Date( c.timestamp ).toISOString().split( 'T' )[0] )
+    ) ).sort();
+};
+
+/**
+ * @param {ApiListObj[]} contribs
  * @param {string} project
+ * @param {number} year
  * @return {Promise<YIRStatsContribs>}
  */
-const summarize = ( contribs, project ) => {
+const summarize = ( contribs, project, year ) => {
     const articles = contribs.filter( ( c ) => c && c.ns === 0 );
     const fileUploads = contribs.filter( ( c ) => c && c.ns === 6 ).length;
     const streak = calculateStreak( contribs );
+    const editedDates = calculateEditedDates( contribs, year );
     const top = topArticles(articles);
     const contribDayofweek = contribs.filter((c)=>c).map((c) => {
         const t = new Date( c.timestamp );
@@ -387,6 +402,7 @@ const summarize = ( contribs, project ) => {
             paragraphs: totalBytes / 1000,
             dayofweek,
             hourofweek,
+            editedDates,
             top5,
             articlesNumber: top.length,
             totalEdits: contribs.length,
@@ -471,7 +487,7 @@ const contributionsFetch = ( username, year, project ) => {
             return resumeContributionsFetch( username, year, project, result );
         } )
         .then( (/** @type {ApiListObj[]} */r ) => {
-            return summarize( r, project);
+            return summarize( r, project, year );
         } );
 
 };
