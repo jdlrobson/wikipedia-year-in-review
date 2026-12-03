@@ -1,2 +1,11 @@
-https://wikipediayir.netlify.app/* https://wikipediayir.jdlrobson.com/:splat 301!
-http://wikipediayir.netlify.app/* https://wikipediayir.jdlrobson.com/:splat 301!
+[[redirects]]
+  from = "https://wikipediayir.netlify.app/*"
+  to = "https://wikipediayir.jdlrobson.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://wikipediayir.netlify.app/*"
+  to = "https://wikipediayir.jdlrobson.com/:splat"
+  status = 301
+  force = true
