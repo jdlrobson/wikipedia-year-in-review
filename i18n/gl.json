@@ -55,11 +55,13 @@
 	"language-yoda": "Yoda",
 	"language-label": "Cambiar a lingua",
 	"you-made-contributions-to": "Fixeches contribucións en",
+	"you-created": "Creaches",
 	"and": "e",
 	"edits-you-made": "Fixeches <strong>$1</strong> <span>edicións</span> en todo o proxecto.",
 	"files-you-uploaded": "Subiches <strong>$1</strong> <span>ficheiros</span> en todo o proxecto.",
 	"files": "ficheiros",
 	"edits": "edicións",
+	"articles-created": "artigos creados",
 	"no-contributions-this-year": "Non editaches este proxecto este ano, pero... <strong>$1</strong> é outro ano para contribuíres á suma de todo o coñecemento humano!",
 	"no-contributions": "Non editaches este proxecto este ano, pero...",
 	"next-year": "é outro ano para contribuíres á suma de todo o coñecemento humano!",
@@ -135,6 +137,8 @@
 	"template-message": "Editaches os modelos <strong>$1</strong> <span>veces</span>",
 	"gadget-message": "Editaches trebellos e mensaxes da interface <strong>$1</strong> <span>veces</span>",
 	"appreciated-message": "Apreciáronte <strong>$1</strong> <span>editores</span>",
-	"appreciated-message-1a": "E mostraches aprecio a outras <strong>$1</strong> <span>persoas</span>",
-	"appreciated-message-1b": "Mostraches aprecio a outras <strong>$1</strong> <span>persoas</span>"
+	"appreciated-message-1a": "E mostraches aprecio a <span>outras persoas</span> <strong>$1</strong> veces.",
+	"appreciated-message-1b": "Mostraches aprecio a outras <strong>$1</strong> <span>persoas</span>",
+	"edit-anniversary-message": "Este é o <strong>$1</strong> <span>ano</span> que editas $2. Grazas por estares aquí. $3",
+	"articles-created-message": "Creaches <strong>$1</strong> <span>artigos</span>. Carafio!"
 }

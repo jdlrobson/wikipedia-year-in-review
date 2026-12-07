@@ -137,6 +137,6 @@
 	"template-message": "틀을 <strong>$1</strong><span>회</span> 편집했습니다",
 	"gadget-message": "소도구와 인터페이스를 <strong>$1</strong><span>회</span> 편집했습니다",
 	"appreciated-message": "<span>편집자</span> <strong>$1명</strong>에게서 감사를 받았습니다",
-	"appreciated-message-1a": "그리고 <span>다른 사용자</span> <strong>$1명</strong>에게 감사를 표했습니다",
+	"appreciated-message-1a": "그리고 <span>다른 사용자</span>에게 <strong>$1</strong>번 감사를 표했습니다.",
 	"appreciated-message-1b": "<span>다른 사용자</span> <strong>$1명</strong>에게 감사를 표했습니다"
 }

@@ -136,5 +136,7 @@
 	"gadget-message": "Dir hutt <strong>$1</strong> <span>Mol</span> Gadgeten an Interface-Messagë geännert",
 	"appreciated-message": "Dir gouft vu(n) <strong>$1</strong> <span>Editeuren</span> appreciéiert",
 	"appreciated-message-1a": "An Dir hutt Är Appreciatioun fir <strong>$1</strong> <span>aner Mënschen</span> ausgedréckt",
-	"appreciated-message-1b": "Dir hutt Är Appreciatioun fir <strong>$1</strong> <span>aner Mënschen</span> ausgedréckt"
+	"appreciated-message-1b": "Dir hutt Är Appreciatioun fir <strong>$1</strong> <span>aner Mënschen</span> ausgedréckt",
+	"editor-label-veteran": "Dir sidd e Veteran!",
+	"editor-label-pioneer": "Dir sidd e Pionéier!"
 }

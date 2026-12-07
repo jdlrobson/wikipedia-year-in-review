@@ -137,6 +137,6 @@
 	"template-message": "Hai modificato i modelli <strong>$1</strong> <span>volte</span>",
 	"gadget-message": "Hai modificato gli accessori e i messaggi dell'interfaccia <strong>$1</strong> <span>volte</span>",
 	"appreciated-message": "Sei stato apprezzato da <strong>$1</strong> <span>editori</span>",
-	"appreciated-message-1a": "E hai mostrato il tuo apprezzamento a <strong>$1</strong> <span>altri umani</span>",
+	"appreciated-message-1a": "E hai mostrato il tuo apprezzamento <span>altri umani</span> <strong>$1</strong> volte.",
 	"appreciated-message-1b": "Hai mostrato il tuo apprezzamento a <strong>$1</strong> <span>altri umani</span>"
 }

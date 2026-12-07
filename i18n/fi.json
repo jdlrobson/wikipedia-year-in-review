@@ -56,11 +56,13 @@
 	"language-yoda": "yoda",
 	"language-label": "Vaihda kieli",
 	"you-made-contributions-to": "Teit muokkauksia artikkeleihin",
+	"you-created": "Loit artikkelin",
 	"and": "ja",
 	"edits-you-made": "Teit <strong>$1</strong><span>muokkausta</span> yhteensä koko hankkeeseen.",
 	"files-you-uploaded": "Tallensit <strong>$1</strong><span>tiedostoa</span> yhteensä koko hankkeeseen.",
 	"files": "tiedostoa",
 	"edits": "muokkausta",
+	"articles-created": "luotua artikkelia",
 	"no-contributions-this-year": "Et muokannut tätä hanketta tänä vuonna, mutta...\n<strong>$1</strong> on uusi vuosi osallistua ihmiskunnan tietämyksen kerryttämiseen!",
 	"no-contributions": "Et muokannut tätä hanketta tänä vuonna, mutta...",
 	"next-year": "on uusi vuosi osallistua ihmiskunnan tietämyksen kerryttämiseen!",
@@ -136,6 +138,7 @@
 	"template-message": "Muokkasit mallineita <strong>$1</strong> <span>kertaa</span>",
 	"gadget-message": "Muokkasit pienoisohjelmia ja järjestelmäviestejä <strong>$1</strong> <span>kertaa</span>",
 	"appreciated-message": "<strong>$1</strong> <span>muokkaajaa</span> kiitti sinua",
-	"appreciated-message-1a": "Ja kiitit <strong>$1</strong> <span>muuta ihmistä</span>",
-	"appreciated-message-1b": "Kiitit <strong>$1</strong> <span>muuta ihmistä</span>"
+	"appreciated-message-1a": "Ja kiitit <span>muita ihmisiä</span> <strong>$1</strong> kertaa.",
+	"appreciated-message-1b": "Kiitit <strong>$1</strong> <span>muuta ihmistä</span>",
+	"articles-created-message": "Loit <strong>$1</strong> <span>artikkelia</span>. Vau!"
 }
