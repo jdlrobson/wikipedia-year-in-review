@@ -142,5 +142,9 @@
 	"edit-anniversary-message": "Ова е <strong>$1</strong><span>годината</span> кога уредувавте на $2. Ви благодариме што сте со нас. $3",
 	"editor-label-builder": "Вие сте градител!",
 	"editor-label-guardian": "Вие сте чувар!",
-	"editor-label-custodian": "Вие сте згрижувач!"
+	"editor-label-custodian": "Вие сте згрижувач!",
+	"editor-label-stalwart": "Вие сте потпорник!",
+	"editor-label-veteran": "Вие сте ветеран!",
+	"editor-label-pioneer": "Вие сте пионер!",
+	"articles-created-message": "Создадовте <strong>$1</strong><span>статии.</span> Восхитувачки!"
 }
