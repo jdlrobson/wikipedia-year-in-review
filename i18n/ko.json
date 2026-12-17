@@ -57,11 +57,13 @@
 	"language-yoda": "요다어",
 	"language-label": "언어 변경",
 	"you-made-contributions-to": "다음 문서에 기여했습니다:",
+	"you-created": "당신이 다음을 만들었습니다:",
 	"and": "그리고",
 	"edits-you-made": "프로젝트 전체에 걸쳐서 <strong>$1회</strong><span>편집</span>을 했습니다.",
 	"files-you-uploaded": "프로젝트 전체에 걸쳐서 <strong>$1개</strong><span>파일</span>을 업로드 했습니다.",
 	"files": "파일",
 	"edits": "편집 수",
+	"articles-created": "개의 문서 생성됨",
 	"no-contributions-this-year": "올해 이 프로젝트를 편집하지는 않았지만... <strong>$1</strong>년은 모든 인류 지식의 총합에 기여할 또 다른 해입니다!",
 	"no-contributions": "올해 이 프로젝트를 편집하지는 않았지만...",
 	"next-year": "년은 모든 인류 지식의 총합에 기여할 또 다른 해입니다!",
@@ -138,5 +140,13 @@
 	"gadget-message": "소도구와 인터페이스를 <strong>$1</strong><span>회</span> 편집했습니다",
 	"appreciated-message": "<span>편집자</span> <strong>$1명</strong>에게서 감사를 받았습니다",
 	"appreciated-message-1a": "그리고 <span>다른 사용자</span>에게 <strong>$1</strong>번 감사를 표했습니다.",
-	"appreciated-message-1b": "<span>다른 사용자</span> <strong>$1명</strong>에게 감사를 표했습니다"
+	"appreciated-message-1b": "<span>다른 사용자</span> <strong>$1명</strong>에게 감사를 표했습니다",
+	"edit-anniversary-message": "당신이 $2를 편집한지 <strong>$1</strong><span>해</span>가 되었습니다. 여기 있어 주셔서 감사합니다. $3",
+	"editor-label-builder": "당신은 건축가입니다!",
+	"editor-label-guardian": "당신은 수호자입니다!",
+	"editor-label-custodian": "당신은 관리인입니다!",
+	"editor-label-stalwart": "당신은 충실한 일꾼입니다!",
+	"editor-label-veteran": "당신은 베테랑입니다!",
+	"editor-label-pioneer": "당신은 선구자입니다!",
+	"articles-created-message": "당신은 <strong>$1</strong>개<span>문서</span>를 생성했습니다. 대단해요!"
 }
